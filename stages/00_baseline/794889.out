@@ -1,0 +1,253 @@
+===============================================================
+Date        : Tue Jun  9 10:19:38 PM -03 2026
+SubmitHost  : poti5
+SubmitDir   : /home/users/matregnago/dla/stages/00_baseline
+JobID       : 794889
+Node(s)     : poti5
+===============================================================
+Rodando run_id=1 rep=1 (particles=10000 dim=700 tpb=256)
+  -> 2.89s | frozen=10000 | total=10001
+Rodando run_id=1 rep=2 (particles=10000 dim=700 tpb=256)
+  -> 2.849s | frozen=10000 | total=10001
+Rodando run_id=1 rep=3 (particles=10000 dim=700 tpb=256)
+  -> 2.768s | frozen=10000 | total=10001
+Rodando run_id=1 rep=4 (particles=10000 dim=700 tpb=256)
+  -> 2.806s | frozen=10000 | total=10001
+Rodando run_id=1 rep=5 (particles=10000 dim=700 tpb=256)
+  -> 2.875s | frozen=10000 | total=10001
+Rodando run_id=2 rep=1 (particles=20000 dim=700 tpb=256)
+  -> 4.601s | frozen=20000 | total=20001
+Rodando run_id=2 rep=2 (particles=20000 dim=700 tpb=256)
+  -> 4.65s | frozen=20000 | total=20001
+Rodando run_id=2 rep=3 (particles=20000 dim=700 tpb=256)
+  -> 4.324s | frozen=20000 | total=20001
+Rodando run_id=2 rep=4 (particles=20000 dim=700 tpb=256)
+  -> 4.488s | frozen=20000 | total=20001
+Rodando run_id=2 rep=5 (particles=20000 dim=700 tpb=256)
+  -> 4.471s | frozen=20000 | total=20001
+Rodando run_id=3 rep=1 (particles=30000 dim=700 tpb=256)
+  -> 6.192s | frozen=30000 | total=30001
+Rodando run_id=3 rep=2 (particles=30000 dim=700 tpb=256)
+  -> 6.163s | frozen=30000 | total=30001
+Rodando run_id=3 rep=3 (particles=30000 dim=700 tpb=256)
+  -> 6.313s | frozen=30000 | total=30001
+Rodando run_id=3 rep=4 (particles=30000 dim=700 tpb=256)
+  -> 6.129s | frozen=30000 | total=30001
+Rodando run_id=3 rep=5 (particles=30000 dim=700 tpb=256)
+  -> 6.318s | frozen=30000 | total=30001
+Rodando run_id=4 rep=1 (particles=40000 dim=700 tpb=256)
+  -> 7.824s | frozen=40000 | total=40001
+Rodando run_id=4 rep=2 (particles=40000 dim=700 tpb=256)
+  -> 7.662s | frozen=40000 | total=40001
+Rodando run_id=4 rep=3 (particles=40000 dim=700 tpb=256)
+  -> 7.761s | frozen=40000 | total=40001
+Rodando run_id=4 rep=4 (particles=40000 dim=700 tpb=256)
+  -> 7.438s | frozen=40000 | total=40001
+Rodando run_id=4 rep=5 (particles=40000 dim=700 tpb=256)
+  -> 7.453s | frozen=40000 | total=40001
+Rodando run_id=5 rep=1 (particles=50000 dim=700 tpb=256)
+  -> 9.18s | frozen=50000 | total=50001
+Rodando run_id=5 rep=2 (particles=50000 dim=700 tpb=256)
+  -> 9.593s | frozen=50000 | total=50001
+Rodando run_id=5 rep=3 (particles=50000 dim=700 tpb=256)
+  -> 9.274s | frozen=50000 | total=50001
+Rodando run_id=5 rep=4 (particles=50000 dim=700 tpb=256)
+  -> 9.384s | frozen=50000 | total=50001
+Rodando run_id=5 rep=5 (particles=50000 dim=700 tpb=256)
+  -> 9.321s | frozen=50000 | total=50001
+Rodando run_id=6 rep=1 (particles=60000 dim=700 tpb=256)
+  -> 12.302s | frozen=60000 | total=60001
+Rodando run_id=6 rep=2 (particles=60000 dim=700 tpb=256)
+  -> 12.166s | frozen=60000 | total=60001
+Rodando run_id=6 rep=3 (particles=60000 dim=700 tpb=256)
+  -> 12.159s | frozen=60000 | total=60001
+Rodando run_id=6 rep=4 (particles=60000 dim=700 tpb=256)
+  -> 12.074s | frozen=60000 | total=60001
+Rodando run_id=6 rep=5 (particles=60000 dim=700 tpb=256)
+  -> 12.171s | frozen=60000 | total=60001
+Rodando run_id=7 rep=1 (particles=70000 dim=700 tpb=256)
+  -> 14.643s | frozen=70000 | total=70001
+Rodando run_id=7 rep=2 (particles=70000 dim=700 tpb=256)
+  -> 14.456s | frozen=70000 | total=70001
+Rodando run_id=7 rep=3 (particles=70000 dim=700 tpb=256)
+  -> 14.862s | frozen=70000 | total=70001
+Rodando run_id=7 rep=4 (particles=70000 dim=700 tpb=256)
+  -> 14.553s | frozen=70000 | total=70001
+Rodando run_id=7 rep=5 (particles=70000 dim=700 tpb=256)
+  -> 14.58s | frozen=70000 | total=70001
+Rodando run_id=8 rep=1 (particles=80000 dim=700 tpb=256)
+  -> 15.879s | frozen=80000 | total=80001
+Rodando run_id=8 rep=2 (particles=80000 dim=700 tpb=256)
+  -> 15.792s | frozen=80000 | total=80001
+Rodando run_id=8 rep=3 (particles=80000 dim=700 tpb=256)
+  -> 15.921s | frozen=80000 | total=80001
+Rodando run_id=8 rep=4 (particles=80000 dim=700 tpb=256)
+  -> 15.789s | frozen=80000 | total=80001
+Rodando run_id=8 rep=5 (particles=80000 dim=700 tpb=256)
+  -> 16.06s | frozen=80000 | total=80001
+Rodando run_id=9 rep=1 (particles=90000 dim=700 tpb=256)
+  -> 16.003s | frozen=90000 | total=90001
+Rodando run_id=9 rep=2 (particles=90000 dim=700 tpb=256)
+  -> 16.036s | frozen=90000 | total=90001
+Rodando run_id=9 rep=3 (particles=90000 dim=700 tpb=256)
+  -> 16.869s | frozen=90000 | total=90001
+Rodando run_id=9 rep=4 (particles=90000 dim=700 tpb=256)
+  -> 15.967s | frozen=90000 | total=90001
+Rodando run_id=9 rep=5 (particles=90000 dim=700 tpb=256)
+  -> 15.997s | frozen=90000 | total=90001
+Rodando run_id=10 rep=1 (particles=100000 dim=700 tpb=256)
+  -> 16.948s | frozen=100000 | total=100001
+Rodando run_id=10 rep=2 (particles=100000 dim=700 tpb=256)
+  -> 16.961s | frozen=100000 | total=100001
+Rodando run_id=10 rep=3 (particles=100000 dim=700 tpb=256)
+  -> 16.604s | frozen=100000 | total=100001
+Rodando run_id=10 rep=4 (particles=100000 dim=700 tpb=256)
+  -> 16.623s | frozen=100000 | total=100001
+Rodando run_id=10 rep=5 (particles=100000 dim=700 tpb=256)
+  -> 16.693s | frozen=100000 | total=100001
+Rodando run_id=11 rep=1 (particles=110000 dim=700 tpb=256)
+  -> 16.784s | frozen=110000 | total=110001
+Rodando run_id=11 rep=2 (particles=110000 dim=700 tpb=256)
+  -> 16.849s | frozen=110000 | total=110001
+Rodando run_id=11 rep=3 (particles=110000 dim=700 tpb=256)
+  -> 17.018s | frozen=110000 | total=110001
+Rodando run_id=11 rep=4 (particles=110000 dim=700 tpb=256)
+  -> 16.735s | frozen=110000 | total=110001
+Rodando run_id=11 rep=5 (particles=110000 dim=700 tpb=256)
+  -> 16.988s | frozen=110000 | total=110001
+Rodando run_id=12 rep=1 (particles=120000 dim=700 tpb=256)
+  -> 17.463s | frozen=120000 | total=120001
+Rodando run_id=12 rep=2 (particles=120000 dim=700 tpb=256)
+  -> 17.906s | frozen=120000 | total=120001
+Rodando run_id=12 rep=3 (particles=120000 dim=700 tpb=256)
+  -> 17.401s | frozen=120000 | total=120001
+Rodando run_id=12 rep=4 (particles=120000 dim=700 tpb=256)
+  -> 17.524s | frozen=120000 | total=120001
+Rodando run_id=12 rep=5 (particles=120000 dim=700 tpb=256)
+  -> 17.397s | frozen=120000 | total=120001
+Rodando run_id=13 rep=1 (particles=130000 dim=700 tpb=256)
+  -> 17.682s | frozen=130000 | total=130001
+Rodando run_id=13 rep=2 (particles=130000 dim=700 tpb=256)
+  -> 18.296s | frozen=130000 | total=130001
+Rodando run_id=13 rep=3 (particles=130000 dim=700 tpb=256)
+  -> 17.759s | frozen=130000 | total=130001
+Rodando run_id=13 rep=4 (particles=130000 dim=700 tpb=256)
+  -> 17.816s | frozen=130000 | total=130001
+Rodando run_id=13 rep=5 (particles=130000 dim=700 tpb=256)
+  -> 18.415s | frozen=130000 | total=130001
+Rodando run_id=14 rep=1 (particles=140000 dim=700 tpb=256)
+  -> 19.028s | frozen=140000 | total=140001
+Rodando run_id=14 rep=2 (particles=140000 dim=700 tpb=256)
+  -> 17.882s | frozen=140000 | total=140001
+Rodando run_id=14 rep=3 (particles=140000 dim=700 tpb=256)
+  -> 18.93s | frozen=140000 | total=140001
+Rodando run_id=14 rep=4 (particles=140000 dim=700 tpb=256)
+  -> 18.832s | frozen=140000 | total=140001
+Rodando run_id=14 rep=5 (particles=140000 dim=700 tpb=256)
+  -> 18.149s | frozen=140000 | total=140001
+Rodando run_id=15 rep=1 (particles=150000 dim=700 tpb=256)
+  -> 18.796s | frozen=150000 | total=150001
+Rodando run_id=15 rep=2 (particles=150000 dim=700 tpb=256)
+  -> 18.425s | frozen=150000 | total=150001
+Rodando run_id=15 rep=3 (particles=150000 dim=700 tpb=256)
+  -> 18.881s | frozen=150000 | total=150001
+Rodando run_id=15 rep=4 (particles=150000 dim=700 tpb=256)
+  -> 18.388s | frozen=150000 | total=150001
+Rodando run_id=15 rep=5 (particles=150000 dim=700 tpb=256)
+  -> 18.304s | frozen=150000 | total=150001
+Rodando run_id=16 rep=1 (particles=160000 dim=700 tpb=256)
+  -> 19.369s | frozen=160000 | total=160001
+Rodando run_id=16 rep=2 (particles=160000 dim=700 tpb=256)
+  -> 19.242s | frozen=160000 | total=160001
+Rodando run_id=16 rep=3 (particles=160000 dim=700 tpb=256)
+  -> 19.263s | frozen=160000 | total=160001
+Rodando run_id=16 rep=4 (particles=160000 dim=700 tpb=256)
+  -> 19.022s | frozen=160000 | total=160001
+Rodando run_id=16 rep=5 (particles=160000 dim=700 tpb=256)
+  -> 18.761s | frozen=160000 | total=160001
+Rodando run_id=17 rep=1 (particles=170000 dim=700 tpb=256)
+  -> 19.322s | frozen=170000 | total=170001
+Rodando run_id=17 rep=2 (particles=170000 dim=700 tpb=256)
+  -> 19.03s | frozen=170000 | total=170001
+Rodando run_id=17 rep=3 (particles=170000 dim=700 tpb=256)
+  -> 19.016s | frozen=170000 | total=170001
+Rodando run_id=17 rep=4 (particles=170000 dim=700 tpb=256)
+  -> 19.126s | frozen=170000 | total=170001
+Rodando run_id=17 rep=5 (particles=170000 dim=700 tpb=256)
+  -> 19.44s | frozen=170000 | total=170001
+Rodando run_id=18 rep=1 (particles=180000 dim=700 tpb=256)
+  -> 19.167s | frozen=180000 | total=180001
+Rodando run_id=18 rep=2 (particles=180000 dim=700 tpb=256)
+  -> 19.495s | frozen=180000 | total=180001
+Rodando run_id=18 rep=3 (particles=180000 dim=700 tpb=256)
+  -> 19.266s | frozen=180000 | total=180001
+Rodando run_id=18 rep=4 (particles=180000 dim=700 tpb=256)
+  -> 19.542s | frozen=180000 | total=180001
+Rodando run_id=18 rep=5 (particles=180000 dim=700 tpb=256)
+  -> 19.448s | frozen=180000 | total=180001
+Rodando run_id=19 rep=1 (particles=190000 dim=700 tpb=256)
+  -> 19.577s | frozen=190000 | total=190001
+Rodando run_id=19 rep=2 (particles=190000 dim=700 tpb=256)
+  -> 20.029s | frozen=190000 | total=190001
+Rodando run_id=19 rep=3 (particles=190000 dim=700 tpb=256)
+  -> 19.449s | frozen=190000 | total=190001
+Rodando run_id=19 rep=4 (particles=190000 dim=700 tpb=256)
+  -> 19.619s | frozen=190000 | total=190001
+Rodando run_id=19 rep=5 (particles=190000 dim=700 tpb=256)
+  -> 19.761s | frozen=190000 | total=190001
+Rodando run_id=20 rep=1 (particles=200000 dim=700 tpb=256)
+  -> 19.774s | frozen=200000 | total=200001
+Rodando run_id=20 rep=2 (particles=200000 dim=700 tpb=256)
+  -> 19.897s | frozen=200000 | total=200001
+Rodando run_id=20 rep=3 (particles=200000 dim=700 tpb=256)
+  -> 19.814s | frozen=200000 | total=200001
+Rodando run_id=20 rep=4 (particles=200000 dim=700 tpb=256)
+  -> 19.786s | frozen=200000 | total=200001
+Rodando run_id=20 rep=5 (particles=200000 dim=700 tpb=256)
+  -> 19.447s | frozen=200000 | total=200001
+Concluído o DOE. Resultados em /scratch/matregnago//dla_dla-00-baseline_794889/results/results.csv
+=== TRACE (nsys) ===
+
+Iniciando a simulação...
+
+Simulação finalizada!
+
+Resultados
+Tempo de execução: 14.828 segundos
+Partículas congeladas: 70000
+Total de pontos: 70001
+Collecting data...
+Generating '/tmp/nix-shell.iURYTq/nsys-report-4484.qdstrm'
+[1/1] [0%                          ] trace.nsys-rep[1/1] [0%                          ] trace.nsys-rep[1/1] [=========43%                ] trace.nsys-rep[1/1] [===========50%              ] trace.nsys-rep[1/1] [===========51%              ] trace.nsys-rep[1/1] [===========52%              ] trace.nsys-rep[1/1] [=============60%            ] trace.nsys-rep[1/1] [===============67%          ] trace.nsys-rep[1/1] [=================74%        ] trace.nsys-rep[1/1] [==================75%       ] trace.nsys-rep[1/1] [===================82%      ] trace.nsys-rep[1/1] [=====================89%    ] trace.nsys-rep[1/1] [=======================96%  ] trace.nsys-rep[1/1] [========================98% ] trace.nsys-rep[1/1] [========================100%] trace.nsys-rep[1/1] [========================100%] trace.nsys-rep
+Generated:
+	/scratch/matregnago//dla_dla-00-baseline_794889/results/trace.nsys-rep
+=== ENERGIA (nvidia-smi, run limpo sem nsys) ===
+
+Iniciando a simulação...
+
+Simulação finalizada!
+
+Resultados
+Tempo de execução: 15.126 segundos
+Partículas congeladas: 70000
+Total de pontos: 70001
+num_particles,gpu,prog_time_s,window_s,samples,energy_j,power_mean_w,power_max_w
+70000,0,15.126,15.407,123,1653.48,107.90,118.81
+=== NSIGHT COMPUTE (ncu) — confirma o diagnostico do kernel ===
+==PROF== Connected to process 1948645 (/scratch/matregnago/dla_dla-00-baseline_794889/dla)
+
+Iniciando a simulação...
+==PROF== Profiling "randomWalk": 0%.
+==WARNING== Launching the workload is taking more time than expected. If this continues to hang, terminate the profile and re-try by profiling the range of all related launches using '--replay-mode range'. See https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#replay for more details.
+...50%....100% - 17 passes
+
+Simulação finalizada!
+
+Resultados
+Tempo de execução: 124.022 segundos
+Partículas congeladas: 70000
+Total de pontos: 70001
+==PROF== Disconnected from process 1948645
+==PROF== Report: /scratch/matregnago//dla_dla-00-baseline_794889/results/ncu_randomWalk.ncu-rep
+Concluído. DOE + trace + energia + ncu em /scratch/matregnago//dla_dla-00-baseline_794889/results
+/scratch/matregnago//dla_dla-00-baseline_794889/results -> /home/users/matregnago/dla/stages/00_baseline/data/dla-00-baseline_794889
